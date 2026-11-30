@@ -32,7 +32,7 @@
     --text-secondary: #fff;
     --bg-cards: #F4F7FB;
     --border: #CBD5E1;
-    --link: #25459d;
+    --link: #777;
     --link-hover: #1d50dd;
     --text-hover: #242e47;
   }
@@ -337,6 +337,10 @@ html {
   }
 }
 
+@media (prefers-reduced-transparency: reduce) {
+  /* TODO */
+}
+
 @media (forced-colors: active) {
   .site-header,
   footer {
@@ -380,53 +384,5 @@ html {
   #dovednosti th,
   #dovednosti td {
     border: 1px solid CanvasText;
-  }
-}
-
-@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
-  :root {
-    color-scheme: dark;
-    --bg-body: #000000;
-    --bg-header-footer: #000000;
-    --bg-content: #000000;
-    --heading-color: #FFFFFF;
-    --text-main: #FFFFFF;
-    --text-secondary: #FFFFFF;
-    --bg-cards: #000000;
-    --border: #FFFFFF;
-    --link: #FFFFFF;
-    --link-hover: #FFFFFF;
-    --nav-hover-bg: #FFFFFF;
-    --nav-hover-text: #000000;
-  }
-
-  .site-header,
-  footer {
-    background-image: none;
-    border-color: #FFFFFF;
-  }
-
-  #o-mne,
-  #projekty,
-  #dovednosti,
-  #kontakt,
-  .project-cards .card {
-    border-color: #FFFFFF;
-  }
-
-  .navigation a,
-  #kontakt a {
-    text-decoration: underline;
-  }
-
-  .navigation a:hover,
-  .navigation a:focus-visible {
-    background-color: #FFFFFF;
-    color: #000000;
-  }
-
-  :focus-visible {
-    outline: 3px solid #FFFFFF;
-    outline-offset: 3px;
   }
 }
