@@ -19,13 +19,17 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 ## Test media rules
 
-| Nastavení | Co jsem při emulaci viděl | V pořádku |
-| --- | --- | --- |
-| prefers-color-scheme: dark | TODO | TODO |
-| prefers-contrast: more | TODO | TODO |
-| prefers-reduced-motion: reduce | TODO | TODO |
-| prefers-reduced-transparency: reduce | TODO | TODO |
-| forced-colors: active | TODO | TODO |
+| Nastavení | Co se mění |
+| --- | --- |
+| min-width: 30em | Sekce O mně přejde z jednoho sloupce na dva, aby se na širší obrazovce fotka zobrazila vedle textu. |
+| min-width: 40em | Hlavička se změní ze svislého rozložení na vodorovné, aby jméno a navigace byly vedle sebe. |
+| min-width: 45em | Dovednosti a kontakt se zobrazí ve dvou sloupcích, protože je pro ně dost místa. |
+| prefers-color-scheme: dark | Barvy stránky se přepnou na tmavé schéma | 
+| prefers-contrast: more | Barvy stránky se přepnou na tmavé schéma |
+| prefers-reduced-motion: reduce | Animace, přechody a plynulé rolování se vypnou, aby stránka omezila pohyb. |
+| prefers-reduced-transparency: reduce | Na stránce nemám |
+| forced-colors: active | Okraje a fokus použijí systémové barvy, aby zůstaly viditelné ve vynuceném barevném režimu. |
+| prefers-color-scheme: dark and prefers-contrast: more | Při současném tmavém režimu a vyšším kontrastu se použije kombinace černého pozadí a bílého textu. |
 
 ## Kritéria WCAG 2.2 úrovně A a AA
 
