@@ -32,7 +32,11 @@
     --text-secondary: #fff;
     --bg-cards: #F4F7FB;
     --border: #CBD5E1;
+<<<<<<< HEAD
     --link: #67ed67;
+=======
+    --link: #0048ff;
+>>>>>>> feature/barvy-b
     --link-hover: #1d50dd;
     --text-hover: #242e47;
   }
