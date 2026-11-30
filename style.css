@@ -204,6 +204,15 @@ footer {
   margin: 0;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+.navigation a,
+#kontakt a {
+  transition: color 150ms ease, background-color 150ms ease;
+}
+
 @media (min-width: 30em) {
   #o-mne {
     display: grid;
@@ -317,7 +326,15 @@ footer {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
