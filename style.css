@@ -1,12 +1,15 @@
 :focus-visible {
-  outline: 2px solid #3d5673;
-  outline-offset: 2px;
+  outline: 1px solid var(--text-main);
+  outline-offset: 3px;
 }
 
 .skip-link {
   position: absolute;
-  margin: 0.2rem;
+  margin: 0.5rem;
   transform: translateY(-250%);
+  color: var(--link);
+  text-decoration-thickness: 0.1em;
+  text-underline-offset: 0.15em;
 }
 
 .skip-link:focus-visible {
@@ -15,16 +18,194 @@
   transform: translateY(0);
 }
 
+:root {
+  --bg-body: #edeff1;
+  --bg-header-footer: linear-gradient(130deg, #242e47, #6c7185);
+  --bg-content: #fff;
+  --heading-color: #fff;
+  --text-main: #242e47;
+  --text-secondary: #fff;
+  --bg-cards: #F4F7FB;
+  --border: #CBD5E1;
+  --link: #25459d;
+  --link-hover: #1d50dd;
+}
+
 body{
+  box-sizing: border-box;
   font-size: 1rem;
   line-height: 1.6;
-  background-color: #F4F7FB;
-  color: 	#172033;
+  background-color: var(--bg-body);
+  color: var(--text-main);
+  margin: 0;
 }
 
 img {
   max-width: 100%;
   height: auto;
+}
+
+.site-header {
+  background: var(--bg-header-footer);
+  color: var(--text-secondary);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  margin: 0 0.5rem 0.5rem 0.5rem;
+}
+
+.heading h1, .heading p {
+  margin: 0;
+}
+
+.heading h1 {
+  font-size: 2.5rem;
+}
+
+.heading p {
+  font-size: 0.8rem;
+}
+
+.navigation a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  padding: 1rem;
+  border-radius: 0.25rem;
+}
+
+.navigation a:hover, .navigation a:focus{
+  background-color: var(--text-secondary);
+  color: var(--text-main);
+}
+
+.navigation {
+  display: flex;
+  gap: 1.25rem;
+  list-style: none;
+}
+
+#o-mne {
+  display: grid;
+  grid-template-columns: 11rem 1fr;
+  grid-template-areas: 
+    "img heading"
+    "img text";
+  align-items: center;
+  background-color: var(--bg-content);
+  border-radius: 0.25rem;
+  margin: 0.5rem;
+}
+
+#o-mne img {
+  grid-area: img;
+  width: 100%;
+  max-width: 10rem;
+  border-radius: 0.25rem;
+  margin: 0.5rem;
+}
+
+#o-mne h2 {
+  grid-area: heading;
+  margin: 0.5rem;
+}
+
+#o-mne p {
+  grid-area: text;
+  margin: 0.5rem;
+}
+
+.project-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+#projekty, #dovednosti, #kontakt{
+  background-color: var(--bg-content);
+  border-radius: 0.25rem;
+  margin: 1rem 0.5rem;
+  padding: 0.5rem;
+  text-align: center;
+  align-self: start;
+}
+
+.project-cards .card {
+  flex: 1 1 18rem;
+  min-width: 0;
+  background-color: var(--bg-cards);
+  border-radius: 0.25rem;
+  border: 1px solid var(--border);
+}
+
+.card h3 {
+  grid-area: heading;
+  margin: 1rem;
+}
+
+.card p {
+  grid-area: text;
+  margin: 1rem;
+}
+
+.project-cards .card img {
+  display: block;
+  width: 100%;
+  max-width: 18rem;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
+  margin: 0.5rem auto 0.5rem;
+}
+
+.skills-contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  text-align: center;
+}
+
+#dovednosti table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+#dovednosti th,
+#dovednosti td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+#dovednosti thead {
+  color: var(--text-secondary);
+  background: var(--bg-header-footer);
+}
+
+#dovednosti tbody tr:nth-child(even) {
+  background-color: var(--bg-cards);
+}
+
+#dovednosti tbody tr:last-child * {
+  border-bottom: 0;
+}
+
+#kontakt a {
+  color: var(--link);
+  text-decoration-thickness: 0.1em;
+  text-underline-offset: 0.15em;
+}
+
+#kontakt a:hover, #kontakt a:focus {
+  color: var(--link-hover);
+}
+
+footer {
+  background: var(--bg-header-footer);
+  color: var(--text-secondary);
+  text-align: center;
+  padding: 0.25rem;
+  margin: 1rem 0.5rem 0 0.5rem;
 }
 
 @media (min-width: 40em) {
