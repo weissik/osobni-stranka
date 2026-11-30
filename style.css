@@ -342,5 +342,47 @@ html {
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  .site-header,
+  footer {
+    background-image: none;
+    background-color: Canvas;
+    color: CanvasText;
+    border: 1px solid CanvasText;
+  }
+
+  #o-mne,
+  #projekty,
+  #dovednosti,
+  #kontakt,
+  .project-cards .card {
+    background-color: Canvas;
+    color: CanvasText;
+    border: 1px solid CanvasText;
+  }
+
+  .navigation a,
+  #kontakt a {
+    color: LinkText;
+    text-decoration: underline;
+  }
+
+  .navigation a {
+    border: 1px solid LinkText;
+  }
+
+  :focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 3px;
+  }
+
+  .navigation a:hover,
+  .navigation a:focus-visible {
+    background-color: Highlight;
+    color: HighlightText;
+  }
+
+  #dovednosti th,
+  #dovednosti td {
+    border: 1px solid CanvasText;
+  }
 }
