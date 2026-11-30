@@ -274,7 +274,46 @@ footer {
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    color-scheme: light;
+    --bg-body: #FFFFFF;
+    --bg-header-footer: #000000;
+    --bg-content: #FFFFFF;
+    --heading-color: #000000;
+    --text-main: #000000;
+    --text-secondary: #FFFFFF;
+    --bg-cards: #FFFFFF;
+    --border: #000000;
+    --link: #000000;
+    --link-hover: #000000;
+  }
+
+  body,
+  .site-header,
+  footer,
+  #o-mne,
+  #projekty,
+  #dovednosti,
+  #kontakt,
+  .card {
+    background-image: none;
+  }
+
+  .site-header,
+  footer,
+  #o-mne,
+  #projekty,
+  #dovednosti,
+  #kontakt,
+  .project-cards .card,
+  #dovednosti th,
+  #dovednosti td {
+    border: 1px solid #000000;
+  }
+
+  .navigation a {
+    text-decoration: underline;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
